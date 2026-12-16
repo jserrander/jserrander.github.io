@@ -1,6 +1,12 @@
 # The URL the site will be built for
 base_url = "https://jserrander.github.io"
 
+# The site's default language
+default_language = "es"
+
+# The title of the site
+title = "Juan Serrano"
+
 # Whether to automatically compile all Sass files in the sass directory
 compile_sass = true
 
