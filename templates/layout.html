@@ -18,6 +18,15 @@
             </header>
             <aside id="layout-nav">
                 {% set root = get_section(path="_index.md") %}
+                {% for p in root.subsections %}
+                    {% set sec = get_section(path=p) %}
+                    <strong>{{ sec.title }}</strong>
+                    {% for page in sec.pages %}
+                        <p>
+                            <a href="{{ page.permalink }}">{{ page.title }}</a>
+                        </p>
+                    {% endfor %}
+                {% endfor %}
                 {% for p in root.pages %}
                     <p>
                         <a href="{{ p.permalink }}">{{ p.title }}</a>
