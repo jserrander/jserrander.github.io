@@ -3,4 +3,6 @@ title = "Home"
 sort_by = "weight"
 +++
 
-This is the homepage!
+# Introducción
+
+Esta es la página principal. Sigue el cambio
