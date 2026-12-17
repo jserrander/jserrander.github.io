@@ -33,7 +33,7 @@ sesiones de preparación.
 * **[LaTeX](/latex/):** guías y recursos para aprender a redactar documentos
 matemáticos de alta calidad tipográfica.
 
-[ies]: https://ieszizur.educacion.navarra.es/
+[ies]: https://ieszizurbhi.web.educacion.navarra.es/
 [unizar]: https://www.unizar.es/
 [ttmna]: https://ttmna.org
 [ome]: https://www.unavarra.es/olimpiada-matematica
