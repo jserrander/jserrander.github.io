@@ -23,14 +23,16 @@
                 {% set root = get_section(path="_index.md") %}
                 {% for p in root.subsections %}
                     {% set sec = get_section(path=p) %}
-                    <strong>{{ sec.title }}</strong>
+                    <p>
+                        <strong>{{ sec.title }}</strong>
+                    </p>
                     {% for page in sec.pages %}
                         <p>
                             <a href="{{ page.permalink }}">{{ page.title }}</a>
                         </p>
                     {% endfor %}
+                    <hr />
                 {% endfor %}
-                <hr />
                 {% for p in root.pages %}
                     <p>
                         <a href="{{ p.permalink }}">{{ p.title }}</a>
