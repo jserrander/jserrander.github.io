@@ -5,7 +5,7 @@ sort_by = "weight"
 
 > μὴ εἶναι βασιλικὴν ἀτραπὸν ἐπὶ γεωμετρίαν.
 >
-> — Euclides *(«No hay camino real para la geometría»).*
+> — Euclides *(«No hay camino de reyes para la geometría»).*
 
 <img src="/img/juan-serrano.jpg" alt="Juan Serrano" class="foto-perfil">
 
