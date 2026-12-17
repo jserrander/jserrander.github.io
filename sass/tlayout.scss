@@ -25,6 +25,28 @@
   margin: 0.6em 0;
 }
 
+/* === PROFILE PHOTO === */
+.foto-perfil {
+  float: right;
+  width: 220px;
+  height: auto;
+  margin: 0 0 1em 1.25em;
+  border-radius: 6px;
+}
+
+h2 {
+  clear: both;
+}
+
+/* === HIGHLIGHTED QUOTES === */
+blockquote {
+  margin: 0 0 1.5em 0;
+  padding: 0.4em 1.2em;
+  background-color: #f4f5f7; // gris muy suave y discreto
+  border-left: 4px solid #888; // línea vertical para darle carácter
+  font-style: italic;
+}
+
 /* === FONTS AND COLORS === */
 body {
   background-color: #fff6f6; // slightly off-white background color
