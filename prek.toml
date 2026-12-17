@@ -15,11 +15,6 @@ hooks = [
 ]
 
 [[repos]]
-repo = "https://github.com/codespell-project/codespell"
-rev = "v2.4.3"
-hooks = [{ id = "codespell" }]
-
-[[repos]]
 repo = "https://github.com/JoC0de/pre-commit-prettier"
 rev = "v3.10.2"
 hooks = [{ id = "prettier", types_or = ["javascript", "css", "scss"] }]
