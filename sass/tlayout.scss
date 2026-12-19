@@ -73,6 +73,29 @@ a:hover {
   text-decoration: underline;
 }
 
+/* === STYLE OF TABLE OF CONTENTS IN MATERIAS === */
+.toc {
+  background-color: #e6e8ec;
+  border-left: 4px solid #555;
+  border-radius: 4px;
+  padding: 0.6em 1.2em;
+  margin: 1.2em 0 1.8em 0;
+  font-size: 0.95rem;
+}
+
+.toc p {
+  margin: 0 0 0.3em 0;
+}
+
+.toc ul {
+  margin: 0;
+  padding-left: 1.2em;
+}
+
+.toc li {
+  margin: 0.2em 0;
+}
+
 /* === MOBILE SUPPORT: For narrow width, 1 column, nav at bottom === */
 @media screen and (max-width: 55rem) {
   #wrapper {

@@ -1,9 +1,10 @@
 +++
 title = "Matemáticas 1.º ESO"
 weight = 100
-+++
 
-Aquí encontrarás los materiales de **Matemáticas de 1.º ESO**.
+[extra]
+intro = "Aquí encontrarás los materiales de **Matemáticas 1.º ESO**."
++++
 
 ## Números naturales
 

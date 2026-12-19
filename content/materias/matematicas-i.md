@@ -1,12 +1,22 @@
 +++
 title = "Matemáticas I"
 weight = 500
+
+[extra]
+intro = "Aquí encontrarás los materiales de la asignatura **Matemáticas I** de 1.º de Bachillerato."
 +++
 
-Aquí encontrarás los materiales de la asignatura **Matemáticas I** de 1.º de
-Bachillerato.
-
 ## Ecuaciones exponenciales y logarítmicas
+
+En este tema se aborda el repaso de potencias y radicales, la definición y
+propiedades de los logaritmos (incluyendo logaritmos decimales, neperianos y
+cambio de base) y la resolución de ecuaciones y sistemas de ecuaciones
+exponenciales y logarítmicas, prestando atención a la comprobación de las
+soluciones válidas.
+
+**Conocimientos previos:** propiedades de potencias y radicales, ecuaciones de
+primer y segundo grado, sistemas de ecuaciones, ecuaciones con radicales y
+fracciones algebraicas, progresiones geométricas.
 
 ### Apuntes
 
@@ -24,6 +34,16 @@ Bachillerato.
 [t1-logaritmos]: /pdf/1-bach-mat1/t1-hoja-logaritmos.pdf
 
 ## Trigonometría
+
+En este tema se aborda el estudio de las razones trigonométricas y sus
+identidades fundamentales, las fórmulas de suma y diferencia de ángulos,
+ángulo doble y mitad, y transformación de sumas en productos. Lo anterior se
+aplica a la resolución de ecuaciones y sistemas trigonométricos, así como la
+resolución de triángulos mediante los teoremas del seno y del coseno.
+
+**Conocimientos previos:** resolución de triángulos rectángulos, teorema de
+Pitágoras, semejanza de triángulos, conversión entre grados y radianes,
+álgebra básica, ecuaciones y sistemas de primer y segundo grado.
 
 ### Apuntes
 
