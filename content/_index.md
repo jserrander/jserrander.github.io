@@ -26,11 +26,11 @@ Esta web nació con el objetivo de servir como repositorio abierto de
 materiales de matemáticas para alumnado, docentes y familias. Todos los
 recursos están disponibles para su descarga en PDF:
 
-* **[Materias](/materias/):** apuntes y hojas de ejercicios y problemas,
+* **Materias:** apuntes y hojas de ejercicios y problemas,
 organizados por bloques temáticos de 1.º de ESO a 2.º de Bachillerato.
-* **[Olimpiada Matemática](/olimpiada/):** materiales y problemas de las
+* **Olimpiada Matemática:** materiales y problemas de las
 sesiones de preparación.
-* **[LaTeX](/latex/):** guías y recursos para aprender a redactar documentos
+* **LaTeX:** guías y recursos para aprender a redactar documentos
 matemáticos de alta calidad tipográfica.
 
 [ies]: https://ieszizurbhi.web.educacion.navarra.es/
