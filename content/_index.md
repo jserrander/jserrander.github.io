@@ -28,8 +28,10 @@ recursos están disponibles para su descarga en PDF:
 
 * **Materias:** apuntes y hojas de ejercicios y problemas,
 organizados por bloques temáticos de 1.º de ESO a 2.º de Bachillerato.
+
 * **Olimpiada Matemática:** materiales y problemas de las
 sesiones de preparación.
+
 * **LaTeX:** guías y recursos para aprender a redactar documentos
 matemáticos de alta calidad tipográfica.
 
