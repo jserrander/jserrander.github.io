@@ -3,12 +3,11 @@ title = "Información sobre LaTeX"
 weight = 10
 +++
 
-Desde hace algunos años he colaborado con el Centro de Apoyo al Profesorado
-de Pamplona para ofrecer cursos de formación sobre [LaTeX][latex], un sistema
-de composición de textos especialmente pensado para documentos científicos y
-técnicos. A diferencia de un procesador de texto convencional, se escribe en
-texto plano indicando la estructura del documento y el programa se encarga de
-maquetarlo con una calidad tipográfica profesional.
+[LaTeX][latex] es un sistema de composición de textos especialmente pensado
+para elaborar documentos científicos y técnicos. A diferencia de un procesador
+de texto convencional, se escribe en texto plano indicando la estructura del
+documento y el programa se encarga de maquetarlo con una calidad tipográfica
+profesional.
 
 Para un docente de matemáticas resulta especialmente útil porque permite
 escribir fŕomulas, tablas y figuras geométricas con absoluta precisión (por
