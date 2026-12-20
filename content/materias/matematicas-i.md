@@ -38,7 +38,7 @@ fracciones algebraicas, progresiones geométricas.
 En este tema se aborda el estudio de las razones trigonométricas y sus
 identidades fundamentales, las fórmulas de suma y diferencia de ángulos,
 ángulo doble y mitad, y transformación de sumas en productos. Lo anterior se
-aplica a la resolución de ecuaciones y sistemas trigonométricos, así como la
+aplica a la resolución de ecuaciones y sistemas trigonométricos, así como a la
 resolución de triángulos mediante los teoremas del seno y del coseno.
 
 **Conocimientos previos:** resolución de triángulos rectángulos, teorema de
@@ -61,3 +61,29 @@ Pitágoras, semejanza de triángulos, conversión entre grados y radianes,
 [t2-h2-1]: /pdf/1-bach-mat1/t2-hoja-trigonometria-2-1.pdf
 [t2-h2-2]: /pdf/1-bach-mat1/t2-hoja-trigonometria-2-2.pdf
 [t2-h2-3]: /pdf/1-bach-mat1/t2-hoja-trigonometria-2-3.pdf
+
+## Funciones reales de una variable real
+
+En este tema se introducen las funciones reales de una variable real, su
+dominio e imagen. A partir de ahí, se estudia el cálculo del dominio en
+funciones polinómicas, racionales, irracionales, logarítmicas y exponenciales.
+También se trabaja la representación gráfica de funciones sencillas,
+operaciones entre funciones, composición, igualdad de funciones y función
+inversa.
+
+**Conocimientos previos:** resolución de ecuaciones e inecuaciones de primer y
+segundo grado, factorización de polinomios, valor absoluto, propiedades de los
+logaritmos.
+
+### Apuntes
+
+* [Apuntes del tema (PDF)][t3-apuntes]
+
+### Hojas de ejercicios y problemas
+
+* [Dominios de funciones (PDF)][t3-h1]
+* [Funciones reales (PDF)][t3-h2]
+
+[t3-apuntes]: /pdf/1-bach-mat1/t3-apuntes-funciones.pdf
+[t3-h1]: /pdf/1-bach-mat1/t3-hoja-dominios.pdf
+[t3-h2]: /pdf/1-bach-mat1/t3-hoja-funciones.pdf
