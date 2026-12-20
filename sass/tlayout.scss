@@ -7,7 +7,38 @@
   margin: 0 auto; // center the wrapper relative to the entire page
 }
 #layout-header {
-  grid-column: 1 / -1; // from the first column to the last column
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  background-color: #e6e8ec;
+  border-bottom: 2px solid #555;
+  padding: 0.8em 1.2em;
+  margin-bottom: 1.5em;
+}
+.header-logo-link {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+.header-logo {
+  width: 52px;
+  height: 52px;
+  display: block;
+}
+.header-text h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  line-height: 1.15;
+}
+.header-text h1 a {
+  color: #222;
+  text-decoration: none;
+}
+.header-text .subtitle {
+  margin: 0.2em 0 0 0;
+  font-size: 0.9rem;
+  color: #444;
 }
 #layout-header h1 {
   font-size: 1.8rem; // 28.8px with a default browser setting of 1rem=16px
@@ -33,7 +64,6 @@
   margin: 0 0 1em 1.25em;
   border-radius: 6px;
 }
-
 h2 {
   clear: both;
 }
@@ -128,6 +158,9 @@ a:hover {
     order: 1; // this bumps the navigation down to the bottom
   }
   .foto-perfil {
+    display: none;
+  }
+  .header-logo-link {
     display: none;
   }
 }

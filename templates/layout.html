@@ -17,7 +17,15 @@
     <body>
         <div id="wrapper">
             <header id="layout-header">
-                <h1><a href="/">Juan Serrano</a></h1>
+                <a href="/" class="header-logo-link" aria-label="Inicio">
+                    <img src="{{ get_url(path='favicon.svg') }}"
+                         alt="Logo de Arquímedes"
+                         class="header-logo" />
+                </a>
+                <div class="header-text">
+                    <h1><a href="/">Juan Serrano</a></h1>
+                    <p class="subtitle">Profesor de Matemáticas · Materiales y apuntes</p>
+                </div>
             </header>
             <aside id="layout-nav">
                 {% set root = get_section(path="_index.md") %}
