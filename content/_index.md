@@ -9,11 +9,11 @@ sort_by = "weight"
 
 <img src="/img/juan-serrano.jpg" alt="Juan Serrano" class="foto-perfil">
 
-Soy **Juan Serrano**, profesor de Enseñanza Secundaria especialista en
-matemáticas en el [IES Zizur][ies], en Zizur Mayor (Navarra). Soy licenciado
-en Matemáticas por la [Universidad de Zaragoza][unizar] y funcionario del
-cuerpo de Profesores de Enseñanza Secundaria del Gobierno de Navarra desde
-2018.
+Esta es la página web de **Juan Serrano**, profesor de Enseñanza
+Secundaria especialista en matemáticas en el [IES Zizur][ies], en Zizur Mayor
+(Navarra). Soy licenciado en Matemáticas por la
+[Universidad de Zaragoza][unizar] y funcionario del cuerpo de Profesores de
+Enseñanza Secundaria del [Gobierno de Navarra][edu] desde 2018.
 
 Desde 2024 coordino el [Taller de Talento Matemático de Navarra][ttmna], una
 actividad extraescolar para alumnado de 3.º y 4.º de ESO. También participo
@@ -37,6 +37,7 @@ matemáticos de alta calidad tipográfica.
 
 [ies]: https://ieszizurbhi.web.educacion.navarra.es/
 [unizar]: https://www.unizar.es/
+[edu]: https://www.educacion.navarra.es/
 [ttmna]: https://ttmna.org
 [ome]: https://www.unavarra.es/olimpiada-matematica
 [upna]: https://www.unavarra.es/
