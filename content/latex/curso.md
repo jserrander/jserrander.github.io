@@ -10,7 +10,7 @@ documento y el programa se encarga de maquetarlo con una calidad tipográfica
 profesional.
 
 Para un docente de matemáticas resulta especialmente útil porque permite
-escribir fŕomulas, tablas y figuras geométricas con absoluta precisión (por
+escribir fórmulas, tablas y figuras geométricas con absoluta precisión (por
 ejemplo, con [TikZ][tikz]), reutilizar plantillas y actualizar hojas de
 ejercicios o exámenes en segundos sin que el diseño se descuadre. Incluso se
 pueden crear presentaciones con [Beamer][beamer]. Todos los materiales de esta
