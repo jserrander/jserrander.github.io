@@ -87,3 +87,29 @@ logaritmos.
 [t3-apuntes]: /pdf/1-bach-mat1/t3-apuntes-funciones.pdf
 [t3-h1]: /pdf/1-bach-mat1/t3-hoja-dominios.pdf
 [t3-h2]: /pdf/1-bach-mat1/t3-hoja-funciones.pdf
+
+## Límites de funciones
+
+En este tema se introduce el concepto de límite en el infinito, unicidad del
+límite y asíntotas horizontales. Se desarrolla el álgebra de límites para
+funciones convergentes y divergentes, el cálculo de límites en el infinito, el
+estudio del número *e* y la indeterminación 1<sup>&infin;</sup>. Se concluye
+con los límites finitos e infinitos en un punto, límites laterales, asíntotas
+verticales y resolución de indeterminaciones.
+
+**Conocimientos previos:** valor absoluto, intervalos y entornos,
+factorización de polinomios, radicales y racionalización, ecuaciones e
+inecuaciones básicas, funciones a trozos.
+
+### Apuntes
+
+* [Apuntes del tema (PDF)][t4-apuntes]
+
+### Hojas de ejercicios y problemas
+
+* [Límites en el infinito (PDF)][t4-h1]
+* [Límites de funciones (PDF)][t4-h2]
+
+[t4-apuntes]: /pdf/1-bach-mat1/t4-apuntes-limites.pdf
+[t4-h1]: /pdf/1-bach-mat1/t4-hoja-limites-infinito.pdf
+[t4-h2]: /pdf/1-bach-mat1/t4-hoja-limites-funciones.pdf
