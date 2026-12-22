@@ -113,3 +113,26 @@ inecuaciones básicas, funciones a trozos.
 [t4-apuntes]: /pdf/1-bach-mat1/t4-apuntes-limites.pdf
 [t4-h1]: /pdf/1-bach-mat1/t4-hoja-limites-infinito.pdf
 [t4-h2]: /pdf/1-bach-mat1/t4-hoja-limites-funciones.pdf
+
+## Continuidad de funciones
+
+En este tema se define la continuidad de una función en un punto y se
+clasifican los distintos tipos de discontinuidades. A continuación, se
+estudian las operaciones con funciones continuas y la continuidad de la
+composición, aplicando todo ello a funciones definidas a trozos, valor
+absoluto y determinación de parámetros.
+
+**Conocimientos previos:** límites finitos e infinitos, límites laterales,
+cálculo de indeterminaciones, factorización de polinomios, valor absoluto,
+dominios de funciones elementales.
+
+### Apuntes
+
+* [Apuntes del tema (PDF)][t5-apuntes]
+
+### Hojas de ejercicios y problemas
+
+* [Continuidad de funciones (PDF)][t5-h1]
+
+[t5-apuntes]: /pdf/1-bach-mat1/t5-apuntes-continuidad.pdf
+[t5-h1]: /pdf/1-bach-mat1/t5-hoja-continuidad.pdf
