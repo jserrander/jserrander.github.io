@@ -136,3 +136,29 @@ dominios de funciones elementales.
 
 [t5-apuntes]: /pdf/1-bach-mat1/t5-apuntes-continuidad.pdf
 [t5-h1]: /pdf/1-bach-mat1/t5-hoja-continuidad.pdf
+
+## Derivabilidad de funciones
+
+En este tema se introduce el concepto de derivada en un punto, su
+interpretación geométrica, derivadas laterales y la relación entre continuidad
+y derivabilidad. Se definen la función derivada y se desarrollan las reglas de
+derivación, la regla de la cadena y las derivadas de funciones elementales.
+
+**Conocimientos previos:** cálculo de límites e indeterminaciones,
+continuidad, composición de funciones, potencias, radicales, logaritmos,
+trigonometría y ecuaciones de la recta.
+
+### Apuntes
+
+* [Apuntes del tema (PDF)][t6-apuntes]
+
+### Hojas de ejercicios y problemas
+
+* [Derivabilidad de funciones (PDF)][t6-h1]
+* [Tabla de derivadas I (PDF)][t6-h2]
+* [Tabla de derivadas II (PDF)][t6-h3]
+
+[t6-apuntes]: /pdf/1-bach-mat1/t6-apuntes-derivabilidad.pdf
+[t6-h1]: /pdf/1-bach-mat1/t6-hoja-derivabilidad.pdf
+[t6-h2]: /pdf/1-bach-mat1/t6-hoja-tabla-derivadas-1.pdf
+[t6-h3]: /pdf/1-bach-mat1/t6-hoja-tabla-derivadas-2.pdf
