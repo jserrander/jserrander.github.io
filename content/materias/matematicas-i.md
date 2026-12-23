@@ -162,3 +162,27 @@ trigonometría y ecuaciones de la recta.
 [t6-h1]: /pdf/1-bach-mat1/t6-hoja-derivabilidad.pdf
 [t6-h2]: /pdf/1-bach-mat1/t6-hoja-tabla-derivadas-1.pdf
 [t6-h3]: /pdf/1-bach-mat1/t6-hoja-tabla-derivadas-2.pdf
+
+## Aplicaciones de la derivada
+
+En este tema se utilizan las derivadas para analizar el comportamiento de una
+función: crecimiento, extremos relativos, concavidad, convexidad y puntos de
+inflexión. Se aborda también la representación gráfica completa y la
+resolución de problemas de optimización algebraicos y geométricos.
+
+**Conocimientos previos:** cálculo de derivadas, límites finitos e infinitos,
+indeterminaciones, continuidad, estudio de signos en intervalos, resolución
+de ecuaciones y sistemas, geometría básica, trigonometría.
+
+### Apuntes
+
+* [Apuntes del tema (PDF)][t7-apuntes]
+
+### Hojas de ejercicios y problemas
+
+* [Aplicaciones de la derivada (PDF)][t7-h1]
+* [Problemas de optimización (PDF)][t7-h2]
+
+[t7-apuntes]: /pdf/1-bach-mat1/t7-apuntes-aplicaciones-derivada.pdf
+[t7-h1]: /pdf/1-bach-mat1/t7-hoja-aplicaciones-derivada.pdf
+[t7-h2]: /pdf/1-bach-mat1/t7-hoja-optimizacion.pdf
