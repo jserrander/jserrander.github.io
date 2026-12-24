@@ -211,3 +211,25 @@ representación de puntos y rectas en el plano.
 [t8-apuntes]: /pdf/1-bach-mat1/t8-apuntes-geometria-plano.pdf
 [t8-h1]: /pdf/1-bach-mat1/t8-hoja-vectores.pdf
 [t8-h2]: /pdf/1-bach-mat1/t8-hoja-recta.pdf
+
+## Lugares geométricos. Cónicas
+
+En este tema se introduce el concepto de lugar geométrico en el plano y se
+estudian las cónicas (circunferencia, elipse, hipérbola y parábola) a partir
+de su definición y sus ecuaciones canónicas. Se profundiza en la
+circunferencia y en la posición relativa de rectas y circunferencias.
+
+**Conocimientos previos:** distancia entre puntos, distancia punto-recta,
+ecuaciones de la recta, sistemas de ecuaciones lineales y cuadráticas,
+ecuaciones de segundo grado, valor absoluto.
+
+### Apuntes
+
+* [Apuntes del tema (PDF)][t9-apuntes]
+
+### Hojas de ejercicios y problemas
+
+* [Lugares geométricos. Cónicas (PDF)][t9-h1]
+
+[t9-apuntes]: /pdf/1-bach-mat1/t9-apuntes-lugares-geometricos-conicas.pdf
+[t9-h1]: /pdf/1-bach-mat1/t9-hoja-circunferencia.pdf
