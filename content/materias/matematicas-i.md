@@ -186,3 +186,28 @@ de ecuaciones y sistemas, geometría básica, trigonometría.
 [t7-apuntes]: /pdf/1-bach-mat1/t7-apuntes-aplicaciones-derivada.pdf
 [t7-h1]: /pdf/1-bach-mat1/t7-hoja-aplicaciones-derivada.pdf
 [t7-h2]: /pdf/1-bach-mat1/t7-hoja-optimizacion.pdf
+
+## Geometría en el plano
+
+En este tema se estudian los vectores fijos y libres en el plano, sus
+operaciones, el concepto de base y coordenadas, y el producto escalar con sus
+aplicaciones métricas. A partir de ahí se desarrollan las ecuaciones de la
+recta, posiciones relativas, ángulos y distancias. Por último, se estudian
+los puntos notables de un triángulo junto con la ecuación de la bisectriz.
+
+**Conocimientos previos:** ecuaciones y sistemas lineales, ecuaciones de
+segundo grado, valor absoluto, trigonometría básica, teorema de Pitágoras y
+representación de puntos y rectas en el plano.
+
+### Apuntes
+
+* [Apuntes del tema (PDF)][t8-apuntes]
+
+### Hojas de ejercicios y problemas
+
+* [Operaciones con vectores (PDF)][t8-h1]
+* [Geometría de la recta (PDF)][t8-h2]
+
+[t8-apuntes]: /pdf/1-bach-mat1/t8-apuntes-geometria-plano.pdf
+[t8-h1]: /pdf/1-bach-mat1/t8-hoja-vectores.pdf
+[t8-h2]: /pdf/1-bach-mat1/t8-hoja-recta.pdf
