@@ -258,3 +258,14 @@ de conteo básicos.
 [t10-apuntes]: /pdf/1-bach-mat1/t10-apuntes-probabilidad.pdf
 [t10-h1]: /pdf/1-bach-mat1/t10-hoja-probabilidad-1.pdf
 [t10-h2]: /pdf/1-bach-mat1/t10-hoja-probabilidad-2.pdf
+
+## Apéndice: Estudio de algunas funciones
+
+En este apéndice se estudian las funciones elementales exponencial,
+logarítmica, seno, coseno, tangente y sus inversas (funciones arco). Se
+detallan sus definiciones, tablas de valores, gráficas y características
+principales.
+
+* [Apuntes del tema (PDF)][A-apuntes]
+
+[A-apuntes]: /pdf/1-bach-mat1/A-apuntes-estudio-funciones.pdf
