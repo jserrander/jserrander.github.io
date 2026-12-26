@@ -101,6 +101,9 @@ operaciones básicas.
 
 ### Hojas de ejercicios y problemas
 
+Las siguientes hojas están adaptadas a partir del material elaborado por
+Sergio Martínez Juste (IES Pilar Lorengar, Zaragoza).
+
 - [00. Nos paramos a pensar (PDF)][t6-00]
 - [01. Buscamos patrones (PDF)][t6-01]
 - [02. Identidades y ecuaciones (PDF)][t6-02]
