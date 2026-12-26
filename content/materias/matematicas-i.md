@@ -233,3 +233,28 @@ ecuaciones de segundo grado, valor absoluto.
 
 [t9-apuntes]: /pdf/1-bach-mat1/t9-apuntes-lugares-geometricos-conicas.pdf
 [t9-h1]: /pdf/1-bach-mat1/t9-hoja-circunferencia.pdf
+
+## Cálculo de probabilidades
+
+En este tema se estudian los experimentos aleatorios, el espacio muestral, los
+sucesos y sus operaciones, junto con las definiciones clásica y axiomática
+de probabilidad. A partir de ahí se desarrollan la probabilidad condicionada,
+la ley de las probabilidades compuestas y los teoremas de la probabilidad
+total y de Bayes.
+
+**Conocimientos previos:** operaciones básicas con conjuntos, fracciones,
+decimales y porcentajes, resolución de ecuaciones de primer grado y métodos
+de conteo básicos.
+
+### Apuntes
+
+* [Apuntes del tema (PDF)][t10-apuntes]
+
+### Hojas de ejercicios y problemas
+
+* [Probabilidad I (PDF)][t10-h1]
+* [Probabilidad II (PDF)][t10-h2]
+
+[t10-apuntes]: /pdf/1-bach-mat1/t10-apuntes-probabilidad.pdf
+[t10-h1]: /pdf/1-bach-mat1/t10-hoja-probabilidad-1.pdf
+[t10-h2]: /pdf/1-bach-mat1/t10-hoja-probabilidad-2.pdf
